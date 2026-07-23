@@ -271,6 +271,4 @@ GitHub: *(https://github.com/nomilabs)*
 
 ---
 
-https://img.shields.io/badge/GitHub-nomilabs-black?style=flat&logo=github
-
 ⭐ If you found this project useful, consider giving it a star.
