@@ -200,6 +200,7 @@ Bitcoin-Next-Close-Forecasting/
 ├── LICENSE
 ├── README.md
 └── requirements.txt
+└──.gitignore
 ```
 
 ---
